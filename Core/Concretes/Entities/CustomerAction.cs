@@ -4,7 +4,7 @@ namespace Core.Concretes.Entities
 {
     public class CustomerAction : BaseAction
     {
-        public Guid CustomerId { get; set; }
+        public string CustomerId { get; set; } = null!;
         public virtual Customer Customer { get; set; } = null!;
     }
 }

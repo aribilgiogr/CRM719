@@ -10,10 +10,10 @@ namespace Core.Concretes.Entities
         public CurrencyCode CurrencyCode { get; set; } = CurrencyCode.TRY;
         public string? Detail { get; set; }
 
-        public Guid CustomerId { get; set; }
+        public string CustomerId { get; set; } = null!;
         public virtual Customer Customer { get; set; } = null!;
 
-        public Guid AssignedUserId { get; set; }
+        public string AssignedUserId { get; set; } = null!;
         public virtual User AssignedUser { get; set; } = null!;
 
         public virtual ICollection<OpportunityAction> Actions { get; set; } = [];

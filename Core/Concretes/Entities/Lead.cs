@@ -12,11 +12,11 @@ namespace Core.Concretes.Entities
         public LeadStatus Status { get; set; } = LeadStatus.New;
         public string? Notes { get; set; }
 
-        public Guid? AssignedUserId { get; set; }
+        public string? AssignedUserId { get; set; }
         public virtual User? AssignedUser { get; set; }
 
         public DateTime? ConvertedAt { get; set; }
-        public Guid? ConvertedCustomerId { get; set; }
+        public string? ConvertedCustomerId { get; set; }
 
         public virtual ICollection<LeadAction> Actions { get; set; } = [];
     }

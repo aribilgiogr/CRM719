@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="Business/Business.csproj" Id="cc0f3232-0c48-4a51-bebc-51a769bc0dfa" />
   <Project Path="Core/Core.csproj" />
+  <Project Path="Data/Data.csproj" Id="da1cc5ab-e9d2-4442-aafd-847c0e451fba" />
+  <Project Path="UI.Web/UI.Web.csproj" Id="27ca17a1-d87c-4ecd-a3e1-28c8a703a37b" />
   <Project Path="Utilities/Utilities.csproj" />
 </Solution>

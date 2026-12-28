@@ -4,7 +4,7 @@ namespace Core.Concretes.Entities
 {
     public class OpportunityAction : BaseAction
     {
-        public Guid OpportunityId { get; set; }
+        public string OpportunityId { get; set; } = null!;
         public virtual Opportunity Opportunity { get; set; } = null!;
     }
 }
