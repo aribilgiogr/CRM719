@@ -52,5 +52,32 @@ namespace UI.Web.Controllers
             }
             return View(model);
         }
+
+        [Authorize, HttpPost]
+        public async Task<IActionResult> Logout()
+        {
+            await auth.LogoutAsync();
+            return RedirectToAction(nameof(Login));
+        }
+
+        public IActionResult ForgotPassword() => View();
+
+        [HttpPost, ValidateAntiForgeryToken]
+        public async Task<IActionResult> ForgotPassword(ForgotPasswordDto model)
+        {
+            if (ModelState.IsValid)
+            {
+                var reply = await auth.ForgotPasswordAsync(model);
+                if (reply.IsSuccess)
+                {
+                    return RedirectToAction(nameof(Login));
+                }
+                foreach (var err in reply.Errors ?? [])
+                {
+                    ModelState.AddModelError(string.Empty, err);
+                }
+            }
+            return View(model);
+        }
     }
 }

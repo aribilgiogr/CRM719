@@ -8,7 +8,7 @@ namespace Core.Concretes.DTOs.Auth
     public class ResetPasswordDto
     {
         [Required]
-        public string AutheticationToken { get; set; } = null!;
+        public string Token { get; set; } = null!;
 
         [Display(Name = "Yeni Parola"), Required, DataType(DataType.Password)]
         public string NewPassword { get; set; } = null!;

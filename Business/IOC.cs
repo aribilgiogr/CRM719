@@ -21,7 +21,7 @@ namespace Business
                     .AddDefaultTokenProviders();
 
             services.AddUnitOfWork();
-
+            services.AddEmailSender(configuration);
             services.AddScoped<IAuthService, AuthService>();
 
             return services;

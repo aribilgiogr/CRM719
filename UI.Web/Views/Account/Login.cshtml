@@ -13,6 +13,9 @@
 <div class="mb-4">
     <label asp-for="Password"></label>
     <input asp-for="Password" class="form-control" />
+    <p class="small m-0 text-end">
+        <a asp-action="forgotpassword" asp-controller="account" class="link-secondary text-decoration-none">Parolamı unuttum</a>
+    </p>
     <span asp-validation-for="Password" class="text-danger"></span>
 </div>
 <div class="form-check form-switch mb-4">
@@ -25,5 +28,4 @@
 <hr />
 <div class="d-flex flex-column text-center small">
     <a asp-action="register" asp-controller="account" class="link-primary text-decoration-none">Kayıt Ol</a>
-    <a asp-action="forgotpassword" asp-controller="account" class="link-primary text-decoration-none">Şifre Hatırlat</a>
 </div>
